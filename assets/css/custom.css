@@ -52,6 +52,42 @@ samp {
   line-height: 1.55;
 }
 
+.prose pre code.language-diff .gd,
+.prose pre code.language-diff .gi {
+  color: #1f2328;
+}
+
+.prose pre code.language-diff .line:has(.gd) {
+  display: block;
+  margin-inline: -1.1428571em;
+  padding-inline: 1.1428571em;
+  background-color: #ffebe9;
+  box-shadow: inset 2px 0 #cf222e;
+}
+
+.prose pre code.language-diff .line:has(.gi) {
+  display: block;
+  margin-inline: -1.1428571em;
+  padding-inline: 1.1428571em;
+  background-color: #dafbe1;
+  box-shadow: inset 2px 0 #1a7f37;
+}
+
+.dark .prose pre code.language-diff .gd,
+.dark .prose pre code.language-diff .gi {
+  color: #e6edf3;
+}
+
+.dark .prose pre code.language-diff .line:has(.gd) {
+  background-color: rgb(248 81 73 / 15%);
+  box-shadow: inset 2px 0 #f85149;
+}
+
+.dark .prose pre code.language-diff .line:has(.gi) {
+  background-color: rgb(46 160 67 / 15%);
+  box-shadow: inset 2px 0 #3fb950;
+}
+
 .prose .mermaid {
   width: 100%;
   max-width: 36rem;

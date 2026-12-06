@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Git commits reference trees and blobs, which can be packed together for efficient storage">
+	<defs>
+		<linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0%" stop-color="#07111f" />
+			<stop offset="100%" stop-color="#111b32" />
+		</linearGradient>
+		<linearGradient id="commit" x1="0" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#4f46e5" />
+			<stop offset="100%" stop-color="#2563eb" />
+		</linearGradient>
+		<linearGradient id="blob" x1="0" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#0891b2" />
+			<stop offset="100%" stop-color="#0e7490" />
+		</linearGradient>
+		<radialGradient id="glow" cx="78%" cy="42%" r="58%">
+			<stop offset="0%" stop-color="#0891b2" stop-opacity="0.2" />
+			<stop offset="100%" stop-color="#0891b2" stop-opacity="0" />
+		</radialGradient>
+	</defs>
+	<rect width="1200" height="630" fill="url(#background)" />
+	<rect width="1200" height="630" fill="url(#glow)" />
+	<path d="M0 540H1200" stroke="#334155" stroke-opacity="0.45" />
+	<g fill="#94a3b8" opacity="0.38">
+		<circle cx="40" cy="40" r="2" /><circle cx="80" cy="40" r="2" /><circle cx="120" cy="40" r="2" />
+		<circle cx="40" cy="80" r="2" /><circle cx="80" cy="80" r="2" /><circle cx="120" cy="80" r="2" />
+		<circle cx="1080" cy="40" r="2" /><circle cx="1120" cy="40" r="2" /><circle cx="1160" cy="40" r="2" />
+		<circle cx="1080" cy="80" r="2" /><circle cx="1120" cy="80" r="2" /><circle cx="1160" cy="80" r="2" />
+	</g>
+	<g font-family="Inter, system-ui, -apple-system, sans-serif">
+		<text x="80" y="118" fill="#67e8f9" font-size="15" font-weight="700" letter-spacing="3.2">GIT INTERNALS</text>
+		<text x="80" y="222" fill="#f8fafc" font-size="53" font-weight="800">Under the hood:</text>
+		<text x="80" y="288" fill="#22d3ee" font-size="47" font-weight="800">Git objects &amp; packs</text>
+		<text x="82" y="352" fill="#cbd5e1" font-size="19" font-weight="500">Snapshots, diffs, compression, and archives.</text>
+		<text x="82" y="399" fill="#94a3b8" font-size="13" font-weight="700" letter-spacing="1.4">LOGICAL HISTORY · PHYSICAL STORAGE</text>
+	</g>
+	<g transform="translate(650 105)" font-family="Inter, system-ui, -apple-system, sans-serif">
+		<text x="230" y="0" text-anchor="middle" fill="#94a3b8" font-size="12" font-weight="700" letter-spacing="2">REUSABLE OBJECT GRAPH</text>
+		<rect x="125" y="28" width="210" height="62" rx="13" fill="#101b33" stroke="#818cf8" stroke-width="2" />
+		<text x="230" y="54" text-anchor="middle" fill="#c7d2fe" font-size="10" font-weight="800" letter-spacing="1.2">COMMIT</text>
+		<text x="230" y="75" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">snapshot + parent</text>
+		<path d="M230 90V120" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5" />
+		<rect x="125" y="126" width="210" height="62" rx="13" fill="#0f1d30" stroke="#22d3ee" stroke-width="2" />
+		<text x="230" y="152" text-anchor="middle" fill="#a5f3fc" font-size="10" font-weight="800" letter-spacing="1.2">TREE</text>
+		<text x="230" y="173" text-anchor="middle" fill="#f8fafc" font-size="14" font-weight="700">names + object IDs</text>
+		<path d="M180 188L100 224M280 188L360 224" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5" />
+		<rect x="20" y="228" width="160" height="62" rx="12" fill="#10283a" stroke="#0e7490" stroke-width="2" />
+		<text x="100" y="254" text-anchor="middle" fill="#67e8f9" font-size="10" font-weight="800" letter-spacing="1.2">BLOB</text>
+		<text x="100" y="275" text-anchor="middle" fill="#e0f2fe" font-size="13" font-weight="700">file content</text>
+		<rect x="280" y="228" width="160" height="62" rx="12" fill="#10283a" stroke="#0e7490" stroke-width="2" />
+		<text x="360" y="254" text-anchor="middle" fill="#67e8f9" font-size="10" font-weight="800" letter-spacing="1.2">BLOB</text>
+		<text x="360" y="275" text-anchor="middle" fill="#e0f2fe" font-size="13" font-weight="700">file content</text>
+		<path d="M100 290V332M360 290V332M100 332H360" stroke="#64748b" stroke-width="2" />
+		<rect x="20" y="344" width="420" height="100" rx="14" fill="#0b1728" stroke="#0e7490" stroke-width="2" />
+		<text x="42" y="373" fill="#67e8f9" font-size="11" font-weight="800" letter-spacing="1.6">PACKFILE</text>
+		<text x="42" y="400" fill="#e0f2fe" font-size="14" font-weight="700">compressed objects + optional deltas</text>
+		<rect x="42" y="414" width="375" height="12" rx="6" fill="#10283a" />
+		<rect x="42" y="414" width="245" height="12" rx="6" fill="url(#blob)" />
+	</g>
+	<g font-family="Inter, system-ui, -apple-system, sans-serif" fill="#64748b" font-size="11" font-weight="600">
+		<text x="80" y="582">OBJECTS</text>
+		<circle cx="166" cy="578" r="2" fill="#22d3ee" />
+		<text x="182" y="582">REFERENCES</text>
+		<circle cx="286" cy="578" r="2" fill="#818cf8" />
+		<text x="302" y="582">PACKFILES</text>
+		<text x="1120" y="582" text-anchor="end">CONTENT-ADDRESSED STORAGE</text>
+	</g>
+</svg>
