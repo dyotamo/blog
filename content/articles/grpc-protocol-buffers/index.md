@@ -55,7 +55,7 @@ In a common gRPC setup, **Protocol Buffers define the messages and service contr
 
 ## What is gRPC, and how does it relate to Protocol Buffers?
 
-gRPC is an open-source framework for calling operations exposed by a remote service. It generates typed client and server APIs from a service contract, then handles the network call—including message framing, HTTP/2 transport, status, deadlines, cancellation, and streaming. Protocol Buffers are commonly used to define that contract and encode its messages, but they are a separate technology: Protobuf can be used without gRPC, and gRPC can use other serialization formats.
+gRPC is an open-source framework for calling operations exposed by a remote service. It generates typed client and server APIs from a service contract, then handles the network call, including message framing, HTTP/2 transport, status, deadlines, cancellation, and streaming. Protocol Buffers are commonly used to define that contract and encode its messages, but they are a separate technology: Protobuf can be used without gRPC, and gRPC can use other serialization formats.
 
 A remote call needs agreement on more than a method name. The client and server must agree on the operation, the shape of its request and response, and how to represent those values on the wire. A `.proto` file can define all of these:
 
@@ -309,7 +309,7 @@ A timeout also does not prove that an operation did not happen. A client can sto
 
 ## Why gRPC matters today
 
-Modern applications often split work across services written in different languages and maintained by different teams. gRPC provides a shared, machine-readable contract, generated APIs, and built-in support for request/response calls as well as streaming. Those capabilities make it useful for service-to-service communication, while its trade-offs—especially browser support, binary payload inspection, and operational fit—still matter when choosing an API approach.
+Modern applications often split work across services written in different languages and maintained by different teams. gRPC provides a shared, machine-readable contract, generated APIs, and built-in support for request/response calls as well as streaming. Those capabilities make it useful for service-to-service communication, while its trade-offs, especially browser support, binary payload inspection, and operational fit, still matter when choosing an API approach.
 
 ### Four RPC shapes
 

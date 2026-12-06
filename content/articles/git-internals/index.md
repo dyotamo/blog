@@ -32,7 +32,7 @@ commit
 
 A commit’s tree describes the complete project state at that point in history. This is a *logical snapshot*, not a separate physical copy of every file. If two paths have identical contents, they can reference the same blob. When one file changes, Git creates a new blob for its new contents and new trees for affected directories; unchanged objects remain reusable.
 
-This snapshot model makes history easier to reason about: a commit says “this is the project state,” while its parent links say how that state relates to earlier work. Git does not need to treat a sequence of edits as the only definition of a version. The trade-off is that Git must efficiently identify, share, and later pack those objects—which is why content-addressed IDs and packfiles matter.
+This snapshot model makes history easier to reason about: a commit says “this is the project state,” while its parent links say how that state relates to earlier work. Git does not need to treat a sequence of edits as the only definition of a version. The trade-off is that Git must efficiently identify, share, and later pack those objects, which is why content-addressed IDs and packfiles matter.
 
 ## Content addresses make objects verifiable
 
@@ -52,7 +52,7 @@ Git separates three states that can otherwise seem confusing:
 
 `git add` updates the index; `git commit` writes a tree from it and creates a commit pointing to that tree. This extra step allows a contributor to select which parts of ongoing work belong in a particular commit. That is useful in a project where changes are reviewed, combined, or sent independently.
 
-A branch is a reference to a commit, not a copy of the project. Creating one usually creates a small name pointing at the current commit. A new commit advances that branch reference, while the commit graph preserves its ancestry. This makes parallel lines of work cheap to create and later compare or merge—an important fit for a distributed project with many contributors.
+A branch is a reference to a commit, not a copy of the project. Creating one usually creates a small name pointing at the current commit. A new commit advances that branch reference, while the commit graph preserves its ancestry. This makes parallel lines of work cheap to create and later compare or merge, an important fit for a distributed project with many contributors.
 
 ```mermaid
 gitGraph
@@ -76,7 +76,7 @@ git diff --cached
 git diff HEAD~1 HEAD
 ```
 
-The first command shows unstaged changes; the second shows staged changes relative to `HEAD`; the last compares two commits. Diff algorithms compare sequences—often lines of text—and use heuristics to make the result readable. They do not need to understand the programming language. Most importantly, a human-readable diff is not Git’s canonical record of a commit. The trees and blobs are the stored states; a diff is one way to inspect their relationship. See [`git diff`](https://git-scm.com/docs/git-diff).
+The first command shows unstaged changes; the second shows staged changes relative to `HEAD`; the last compares two commits. Diff algorithms compare sequences, often lines of text, and use heuristics to make the result readable. They do not need to understand the programming language. Most importantly, a human-readable diff is not Git’s canonical record of a commit. The trees and blobs are the stored states; a diff is one way to inspect their relationship. See [`git diff`](https://git-scm.com/docs/git-diff).
 
 A **patch** is diff output in a format that can often be applied to a compatible base. Removed and added lines are commonly marked with `-` and `+`:
 
@@ -107,7 +107,7 @@ The distinction between logical history and physical storage also helps separate
 
 ## The design in one view
 
-Git’s history—from its start in the Linux kernel’s demanding development environment to its current internals—explains why it keeps several responsibilities distinct. Objects describe content and snapshots; references name points in history; the index prepares a commit; diffs compare states; patches exchange changes; and packfiles optimize storage. TAR and gzip address packaging and compression outside version control.
+Git’s history, from its start in the Linux kernel’s demanding development environment to its current internals, explains why it keeps several responsibilities distinct. Objects describe content and snapshots; references name points in history; the index prepares a commit; diffs compare states; patches exchange changes; and packfiles optimize storage. TAR and gzip address packaging and compression outside version control.
 
 The crucial distinction is between **what a version means** and **how its data is stored**. Git preserves a verifiable graph of complete project states, reuses unchanged content, and can change its physical packing without changing that graph. Those choices made a fast, distributed workflow possible, and they remain the foundation for how Git handles history today.
 

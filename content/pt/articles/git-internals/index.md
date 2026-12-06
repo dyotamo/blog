@@ -32,7 +32,7 @@ commit
 
 A tree de um commit descreve o estado completo do projecto naquele ponto do histórico. É um *snapshot lógico*, não uma cópia física independente de cada ficheiro. Se dois caminhos tiverem conteúdos idênticos, podem referenciar o mesmo blob. Quando um ficheiro muda, o Git cria um novo blob para o novo conteúdo e novas trees para os directórios afectados; os objectos que não mudaram continuam reutilizáveis.
 
-Este modelo de snapshots facilita a compreensão do histórico: um commit diz «este é o estado do projecto», enquanto as ligações aos commits antecessores mostram a relação com o trabalho anterior. O Git não precisa de tratar uma sequência de edições como única definição de uma versão. Em contrapartida, tem de identificar, partilhar e posteriormente empacotar os objectos com eficiência — daí a importância dos IDs endereçados pelo conteúdo e dos packfiles.
+Este modelo de snapshots facilita a compreensão do histórico: um commit diz «este é o estado do projecto», enquanto as ligações aos commits antecessores mostram a relação com o trabalho anterior. O Git não precisa de tratar uma sequência de edições como única definição de uma versão. Em contrapartida, tem de identificar, partilhar e posteriormente empacotar os objectos com eficiência, daí a importância dos IDs endereçados pelo conteúdo e dos packfiles.
 
 ## Endereços de conteúdo permitem verificar objectos
 
@@ -52,7 +52,7 @@ O Git separa três estados que podem parecer confusos:
 
 `git add` actualiza o índice; `git commit` cria uma tree a partir dele e um commit que aponta para essa tree. Este passo adicional permite seleccionar que partes do trabalho em curso pertencem a um determinado commit. É útil num projecto em que as alterações são revistas, combinadas ou enviadas de forma independente.
 
-Uma branch é uma referência para um commit, não uma cópia do projecto. Criá-la normalmente significa criar um nome pequeno que aponta para o commit actual. Um novo commit faz avançar a referência dessa branch, enquanto o grafo de commits preserva a ascendência. Assim, é barato criar linhas de trabalho paralelas e compará-las ou integrá-las mais tarde — uma vantagem importante para um projecto distribuído com muitos colaboradores.
+Uma branch é uma referência para um commit, não uma cópia do projecto. Criá-la normalmente significa criar um nome pequeno que aponta para o commit actual. Um novo commit faz avançar a referência dessa branch, enquanto o grafo de commits preserva a ascendência. Assim, é barato criar linhas de trabalho paralelas e compará-las ou integrá-las mais tarde, uma vantagem importante para um projecto distribuído com muitos colaboradores.
 
 ```mermaid
 gitGraph
@@ -76,7 +76,7 @@ git diff --cached
 git diff HEAD~1 HEAD
 ```
 
-O primeiro comando mostra alterações ainda não staged; o segundo mostra alterações staged relativamente a `HEAD`; o último compara dois commits. Os algoritmos de diff comparam sequências — muitas vezes linhas de texto — e usam heurísticas para tornar o resultado legível. Não precisam de compreender a linguagem de programação. Mais importante, um diff legível por humanos não é o registo canónico de um commit no Git. As trees e os blobs são os estados armazenados; um diff é uma forma de observar a relação entre eles. Consulte [`git diff`](https://git-scm.com/docs/git-diff).
+O primeiro comando mostra alterações ainda não staged; o segundo mostra alterações staged relativamente a `HEAD`; o último compara dois commits. Os algoritmos de diff comparam sequências, muitas vezes linhas de texto, e usam heurísticas para tornar o resultado legível. Não precisam de compreender a linguagem de programação. Mais importante, um diff legível por humanos não é o registo canónico de um commit no Git. As trees e os blobs são os estados armazenados; um diff é uma forma de observar a relação entre eles. Consulte [`git diff`](https://git-scm.com/docs/git-diff).
 
 Um **patch** é o resultado de um diff num formato que pode ser aplicado a uma versão base compatível:
 
@@ -107,7 +107,7 @@ A distinção entre histórico lógico e armazenamento físico também ajuda a s
 
 ## O design numa só perspectiva
 
-A história do Git — desde o início no exigente ambiente de desenvolvimento do kernel Linux até aos seus mecanismos actuais — explica por que mantém distintas várias responsabilidades. Os objectos descrevem conteúdo e snapshots; as referências dão nomes a pontos do histórico; o índice prepara um commit; os diffs comparam estados; os patches trocam alterações; e os packfiles optimizam o armazenamento. TAR e gzip tratam do empacotamento e da compressão fora do controlo de versões.
+A história do Git — desde o início no exigente ambiente de desenvolvimento do kernel Linux até aos seus mecanismos actuais, explica por que mantém distintas várias responsabilidades. Os objectos descrevem conteúdo e snapshots; as referências dão nomes a pontos do histórico; o índice prepara um commit; os diffs comparam estados; os patches trocam alterações; e os packfiles optimizam o armazenamento. TAR e gzip tratam do empacotamento e da compressão fora do controlo de versões.
 
 A distinção crucial está entre **o que significa uma versão** e **como os seus dados são armazenados**. O Git preserva um grafo verificável de estados completos do projecto, reutiliza conteúdo inalterado e pode mudar a forma de empacotamento físico sem alterar esse grafo. Estas escolhas tornaram possível um fluxo de trabalho rápido e distribuído e continuam a ser a base da forma como o Git gere o histórico.
 
