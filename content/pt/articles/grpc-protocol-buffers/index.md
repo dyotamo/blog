@@ -309,7 +309,7 @@ Um timeout também não prova que uma operação não ocorreu. O cliente pode de
 
 ## Porque é que gRPC continua a ser importante
 
-As aplicações modernas dividem frequentemente o trabalho por serviços escritos em linguagens diferentes e mantidos por equipas distintas. gRPC oferece um contrato comum legível por máquinas, APIs geradas e suporte integrado tanto para chamadas de pedido/resposta como para streaming. Estas capacidades tornam-no útil na comunicação entre serviços, mas os compromissos — sobretudo o suporte em browsers, a inspecção de payloads binários e a adequação operacional — continuam a ser relevantes na escolha de uma abordagem para a API.
+As aplicações modernas dividem frequentemente o trabalho por serviços escritos em linguagens diferentes e mantidos por equipas distintas. gRPC oferece um contrato comum legível por máquinas, APIs geradas e suporte integrado tanto para chamadas de pedido/resposta como para streaming. Estas capacidades tornam-no útil na comunicação entre serviços, mas os compromissos, sobretudo o suporte em browsers, a inspecção de payloads binários e a adequação operacional, continuam a ser relevantes na escolha de uma abordagem para a API.
 
 ### Quatro formas de RPC
 
