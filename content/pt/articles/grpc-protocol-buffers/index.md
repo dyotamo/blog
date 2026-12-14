@@ -2,7 +2,8 @@
 title: "Das RPC ao gRPC: o que acrescenta o gRPC?"
 description: "Percorra a evolução das RPC até ao gRPC, compreenda os internos do Protocol Buffers e acompanhe uma chamada de um cliente Go através de HTTP/2."
 date: "2026-12-06"
-tags: ["grpc", "protocol-buffers", "protobuf", "distributed-systems", "go", "http2"]
+categories: ["Backend Engineering"]
+tags: ["grpc", "rpc", "protocol-buffers", "distributed-systems", "go", "http2"]
 summary: "Siga um percurso claro desde a história das RPC até ao gRPC moderno, à relação entre gRPC e Protocol Buffers, aos detalhes internos da codificação Protobuf, a um exemplo Go de cliente/servidor e aos compromissos que tornam gRPC útil actualmente."
 coverAlt: "O percurso das RPC tradicionais ao gRPC, com um contrato de serviço, APIs geradas, codificação Protobuf e transporte HTTP/2."
 ---

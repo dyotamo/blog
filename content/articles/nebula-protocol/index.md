@@ -2,7 +2,8 @@
 title: "Nebula Protocol: Framing Cache Requests over TCP"
 description: "How I designed a versioned binary TCP protocol for NebulaCache, my single-node in-memory key/value cache, and the framing, compatibility, and security responsibilities it brings."
 date: "2026-11-23"
-tags: ["nebula-cache", "protocols", "networking", "rust", "tcp", "distributed-systems"]
+categories: ["Backend Engineering"]
+tags: ["nebula-cache", "network-protocols", "tcp", "rust", "binary-protocol", "message-framing", "protocol-versioning"]
 summary: "NebulaCache is my single-node in-memory key/value cache project, with TTLs, bounded memory, and SDKs in five languages. I designed Nebula Protocol to connect those clients to the server over TCP."
 coverAlt: "A Nebula Protocol request frame flowing over TCP from a client SDK to the NebulaCache server."
 aliases: ["/blog/nebula-protocol/"]

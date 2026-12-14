@@ -2,7 +2,8 @@
 title: "Under the Hood: Why Git Is Built This Way"
 description: "Trace Git’s origins and design choices, from its object model and branches to diffs, packfiles, and the boundary between version control and archives."
 date: "2026-12-06"
-tags: ["git", "version-control", "diff", "compression", "archives"]
+categories: ["Software Engineering"]
+tags: ["git", "version-control", "content-addressing", "packfiles", "branching"]
 summary: "Git’s internals make more sense when viewed through the problems it set out to solve. Follow the history behind its object model, references, staging area, diffs, packfiles, and archive tools."
 coverAlt: "Git’s history forms a graph of commits that reference reusable trees and blobs, stored efficiently in packfiles."
 ---

@@ -2,7 +2,8 @@
 title: "Quando o Negócio Encontra a Tecnologia: A História do Dynamo"
 description: "Como um carrinho de compras que não podia falhar levou a Amazon a repensar sistemas de dados distribuídos e por que as prioridades do negócio moldam a arquitectura."
 date: "2026-11-11"
-tags: ["dynamo", "amazon", "distributed-systems", "databases", "cap-theorem", "availability", "consistency", "architecture"]
+categories: ["Distributed Systems & Databases"]
+tags: ["dynamo", "distributed-systems", "key-value-stores", "cap-theorem", "availability", "consistency", "replication"]
 summary: "O Dynamo da Amazon começou com um requisito prático: manter o carrinho de compras disponível, mesmo quando partes do sistema falhassem. Esse requisito ajudou a moldar ideias hoje comuns nas bases de dados distribuídas."
 coverAlt: "Diagrama de um pedido do carrinho de compras a percorrer nós Dynamo replicados."
 aliases: ["/blog/when-business-meets-technology/"]

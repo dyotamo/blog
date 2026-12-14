@@ -9,6 +9,11 @@ pageRef = "articles"
 weight = 20
 
 [[main]]
+name = "Categorias"
+url = "/pt/categories/"
+weight = 25
+
+[[main]]
 name = "Sobre"
 pageRef = "about"
 weight = 30

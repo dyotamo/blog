@@ -2,7 +2,8 @@
 title: "Containers vs. Virtual Machines: What Actually Differs"
 description: "Understand how containers and virtual machines isolate workloads, what they share, and which trade-offs matter when choosing between them."
 date: "2026-07-08"
-tags: ["containers", "virtual-machines", "docker", "kubernetes", "linux", "devops"]
+categories: ["DevOps & Infrastructure"]
+tags: ["containers", "virtual-machines", "linux", "docker", "kubernetes", "isolation"]
 summary: "This article explains the kernel and hardware boundaries behind containers and VMs, then compares their isolation, resource, and operational trade-offs."
 coverAlt: "A virtual machine stack with a guest operating system and hypervisor beside containers sharing a host kernel through a container engine."
 aliases: ["/blog/containers-vs-vms/"]

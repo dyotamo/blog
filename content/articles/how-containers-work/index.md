@@ -2,7 +2,8 @@
 title: "Containers Are Not Virtual Machines: How Do They Actually Work?"
 description: "A practical explanation of processes, namespaces, cgroups, filesystems, networking, security, and Linux runtimes, and what happens when a container starts."
 date: "2026-11-18"
-tags: ["containers", "linux", "docker", "kubernetes", "namespaces", "cgroups", "devops"]
+categories: ["DevOps & Infrastructure"]
+tags: ["containers", "linux", "docker", "kubernetes", "namespaces", "cgroups", "container-security"]
 summary: "Containers are not miniature operating systems. They are Linux processes running with an isolated view of resources, configured limits, and a filesystem prepared by a runtime."
 coverAlt: "Diagram of isolated container processes sharing the host Linux kernel."
 ---

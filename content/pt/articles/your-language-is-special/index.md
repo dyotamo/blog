@@ -2,7 +2,8 @@
 title: "Escolher uma Linguagem de Programação para a Carga de Trabalho"
 description: "O que a orientação da WSO2 para Go e Python revela sobre a escolha de linguagens e runtimes face à carga de trabalho, à equipa e às restrições operacionais."
 date: "2026-11-11"
-tags: ["programming-languages", "java", "go", "wso2", "software-architecture", "cloud-native", "engineering"]
+categories: ["Programming Languages"]
+tags: ["language-selection", "java", "go", "python", "rust", "cloud-native"]
 summary: "A orientação da WSO2 de Java para Go mostra como a escolha de uma linguagem depende da carga de trabalho, das restrições operacionais e dos custos de manutenção do sistema."
 coverAlt: "Java e Go aparecem em cartões de ferramentas acima de uma indicação para escolher a linguagem adequada à carga de trabalho."
 aliases: ["/blog/your-language-is-special/"]

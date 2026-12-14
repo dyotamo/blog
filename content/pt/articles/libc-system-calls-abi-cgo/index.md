@@ -2,7 +2,8 @@
 title: "Afinal, o que é esse tal de libc?"
 description: "Perceba como a libc, as system calls, o carregador ELF e o runtime Go se relacionam e por que binários Linux podem falhar entre glibc e musl."
 date: "2026-11-26"
-tags: ["linux", "libc", "c", "go", "abi", "containers"]
+categories: ["Programming Languages"]
+tags: ["linux", "libc", "c", "go", "abi", "cgo", "glibc", "musl"]
 summary: "A libc não é o kernel nem uma simples coleção de wrappers. Este artigo acompanha a execução de um programa desde as funções de biblioteca até às system calls e explica as implicações de ABI, glibc, musl e CGO."
 coverAlt: "Uma aplicação passa pelo runtime e pelas bibliotecas do sistema antes de solicitar serviços ao kernel através de system calls."
 ---

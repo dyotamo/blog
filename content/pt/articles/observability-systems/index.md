@@ -2,7 +2,8 @@
 title: "Observabilidade de Sistemas: Métricas, Logs e Traces"
 description: "Saiba como métricas, logs e traces descrevem o comportamento de um sistema e ajudam a investigar problemas em produção."
 date: "2026-07-08"
-tags: ["observability", "monitoring", "sre", "opentelemetry", "metrics", "logs", "traces", "devops"]
+categories: ["DevOps & Infrastructure"]
+tags: ["observability", "monitoring", "opentelemetry", "metrics", "logs", "distributed-tracing"]
 summary: "O artigo distingue os três sinais de telemetria, explica como o OpenTelemetry os pode recolher e exportar e aborda limites práticos dos dados de observabilidade."
 coverAlt: "Diagrama que ilustra métricas, logs e traces como pilares da observabilidade."
 aliases: ["/blog/observability-systems/"]

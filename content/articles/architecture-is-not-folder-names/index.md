@@ -2,7 +2,8 @@
 title: "Architecture Is More Than Folder Names"
 description: "Layers, services, and repositories are real only when component responsibilities and dependencies do what their names promise."
 date: "2026-11-11"
-tags: ["software-architecture", "layered-architecture", "clean-architecture", "design-patterns", "java", "modularity"]
+categories: ["Architecture & System Design"]
+tags: ["software-architecture", "clean-architecture", "layered-architecture", "dependency-direction", "modularity", "java"]
 summary: "Creating folders named domain, application, infrastructure, or repository does not implement an architecture. Architecture is defined by component responsibilities, dependencies, and boundaries the system can preserve."
 coverAlt: "A diagram distinguishes folder names from real architecture, shown as responsibilities and dependencies between layers."
 aliases: ["/blog/architecture-is-not-folder-names/"]

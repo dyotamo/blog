@@ -2,7 +2,8 @@
 title: "Foreign Function Interfaces: What Happens Across the Boundary?"
 description: "Follow a Python call into a C shared library and learn how an FFI handles symbols, types, calling conventions, memory, and errors."
 date: "2026-12-07"
-tags: ["ffi", "c", "python", "rust", "abi", "systems-programming"]
+categories: ["Programming Languages"]
+tags: ["ffi", "abi", "c", "python", "rust", "memory-safety", "systems-programming"]
 summary: "An FFI lets code in one language call code in another, but it does not erase the boundary between their runtimes. Follow a ctypes call into native code, then see why ABI compatibility, memory ownership, and explicit error handling matter."
 coverAlt: "A Python runtime crosses an FFI boundary to call a C function in a loaded shared library."
 ---

@@ -2,7 +2,8 @@
 title: "Choosing a Programming Language for the Workload"
 description: "What WSO2’s planned shift toward Go and Python says about matching language and runtime choices to workload, team, and operating constraints."
 date: "2026-11-11"
-tags: ["programming-languages", "java", "go", "wso2", "software-architecture", "cloud-native", "engineering"]
+categories: ["Programming Languages"]
+tags: ["language-selection", "java", "go", "python", "rust", "cloud-native"]
 summary: "WSO2’s Java-to-Go direction illustrates how language choices depend on workload, operating constraints, and the costs of maintaining a system."
 coverAlt: "Java and Go appear as tool cards above a prompt to fit the language to the workload."
 aliases: ["/blog/your-language-is-special/"]

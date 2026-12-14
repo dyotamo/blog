@@ -2,7 +2,8 @@
 title: "When Business Meets Technology: The Story Behind Dynamo"
 description: "How a shopping cart that could not go down led Amazon to rethink distributed data systems, and why business priorities shape architecture."
 date: "2026-11-11"
-tags: ["dynamo", "amazon", "distributed-systems", "databases", "cap-theorem", "availability", "consistency", "architecture"]
+categories: ["Distributed Systems & Databases"]
+tags: ["dynamo", "distributed-systems", "key-value-stores", "cap-theorem", "availability", "consistency", "replication"]
 summary: "Amazon's Dynamo began with a practical business requirement: keep the shopping cart available, even when parts of the system fail. That requirement helped shape ideas now common in distributed databases."
 coverAlt: "Diagram of a shopping cart request flowing through replicated Dynamo nodes."
 aliases: ["/blog/when-business-meets-technology/"]

@@ -2,7 +2,8 @@
 title: "Arquitectura Não é Nome de Pasta"
 description: "Camadas, serviços e repositórios só existem de verdade quando as responsabilidades e dependências do código respeitam o que esses nomes prometem."
 date: "2026-11-11"
-tags: ["software-architecture", "layered-architecture", "clean-architecture", "design-patterns", "java", "modularity"]
+categories: ["Architecture & System Design"]
+tags: ["software-architecture", "clean-architecture", "layered-architecture", "dependency-direction", "modularity", "java"]
 summary: "Criar pastas chamadas domain, application, infrastructure ou repository não implementa uma arquitectura. O que a define são as responsabilidades dos componentes, as dependências entre eles e as fronteiras que o sistema consegue preservar."
 coverAlt: "Um diagrama que distingue nomes de pastas da arquitectura real, representada por responsabilidades e dependências entre camadas."
 aliases: ["/blog/architecture-is-not-folder-names/"]

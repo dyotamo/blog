@@ -2,7 +2,8 @@
 title: "Containers e Máquinas Virtuais: Quais São as Diferenças?"
 description: "Compreenda como containers e máquinas virtuais isolam cargas de trabalho, o que partilham e que compromissos considerar na escolha."
 date: "2026-07-08"
-tags: ["containers", "virtual-machines", "docker", "kubernetes", "linux", "devops"]
+categories: ["DevOps & Infrastructure"]
+tags: ["containers", "virtual-machines", "linux", "docker", "kubernetes", "isolation"]
 summary: "O artigo explica os limites de kernel e hardware por detrás dos containers e das máquinas virtuais e compara os seus compromissos de isolamento, recursos e operação."
 coverAlt: "Uma pilha de máquina virtual com sistema operativo convidado e hipervisor ao lado de containers que partilham um kernel anfitrião através de um motor de containers."
 aliases: ["/blog/containers-vs-vms/"]

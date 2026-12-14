@@ -2,7 +2,8 @@
 title: "Software Licensing: A Dependency Is a Decision Too"
 description: "MIT, BSD, GPL, LGPL, and AGPL are more than labels. Understand permissions, distribution obligations, and how to track your dependencies’ licenses."
 date: "2026-11-11"
-tags: ["software-licensing", "open-source", "copyleft", "compliance", "dependencies", "software-architecture"]
+categories: ["Software Engineering"]
+tags: ["software-licensing", "open-source", "copyleft", "license-compliance", "dependencies", "sbom"]
 summary: "Permissive and copyleft licenses make different trade-offs. The risk is not using one particular license blindly, but failing to understand the obligations that apply when software is combined or distributed."
 coverAlt: "A software dependency tree with different licenses being reviewed before a product is distributed."
 aliases: ["/blog/software-licensing/"]

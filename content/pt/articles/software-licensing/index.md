@@ -2,7 +2,8 @@
 title: "Licenciamento de Software: Uma Dependência Também é uma Decisão"
 description: "MIT, BSD, GPL, LGPL e AGPL não são apenas etiquetas. Entenda permissões, obrigações de distribuição e como acompanhar as licenças das dependências."
 date: "2026-11-11"
-tags: ["software-licensing", "open-source", "copyleft", "compliance", "dependencies", "software-architecture"]
+categories: ["Software Engineering"]
+tags: ["software-licensing", "open-source", "copyleft", "license-compliance", "dependencies", "sbom"]
 summary: "Licenças permissivas e copyleft fazem compromissos diferentes. O risco não é usar uma licença específica às cegas, mas não saber quais obrigações se aplicam quando o software é combinado ou distribuído."
 coverAlt: "Uma árvore de dependências de software com licenças diferentes a ser analisada antes da distribuição de um produto."
 aliases: ["/blog/software-licensing/"]

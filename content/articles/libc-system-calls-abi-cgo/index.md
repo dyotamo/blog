@@ -2,7 +2,8 @@
 title: "So, What Exactly Is libc?"
 description: "Learn how libc, system calls, the ELF loader, and Go's runtime fit together,and why Linux binaries can fail across glibc and musl environments."
 date: "2026-11-26"
-tags: ["linux", "libc", "c", "go", "abi", "containers"]
+categories: ["Programming Languages"]
+tags: ["linux", "libc", "c", "go", "abi", "cgo", "glibc", "musl"]
 summary: "Libc is neither the kernel nor merely a collection of wrappers. Follow a program from library functions to system calls, then see the implications of the ABI, glibc, musl, and CGO."
 coverAlt: "An application passes through its runtime and system libraries before requesting kernel services through system calls."
 ---

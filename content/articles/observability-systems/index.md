@@ -2,7 +2,8 @@
 title: "System Observability: Metrics, Logs, and Traces"
 description: "Learn how metrics, logs, and traces describe system behavior and help engineers investigate production issues."
 date: "2026-07-08"
-tags: ["observability", "monitoring", "sre", "opentelemetry", "metrics", "logs", "traces", "devops"]
+categories: ["DevOps & Infrastructure"]
+tags: ["observability", "monitoring", "opentelemetry", "metrics", "logs", "distributed-tracing"]
 summary: "This article distinguishes the three telemetry signals, explains how OpenTelemetry can collect and export them, and considers practical limits of observability data."
 coverAlt: "Diagram illustrating metrics, logs, and traces as observability pillars."
 aliases: ["/blog/observability-systems/"]

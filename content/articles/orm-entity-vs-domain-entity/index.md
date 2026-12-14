@@ -2,7 +2,8 @@
 title: "An ORM Entity Is Not a Domain Entity"
 description: "They may start with the same fields, but persistence models and domain models have different jobs. Learn where they diverge and when keeping them apart pays off."
 date: "2026-11-11"
-tags: ["orm", "domain-driven-design", "software-architecture", "persistence", "domain-model", "clean-architecture"]
+categories: ["Architecture & System Design"]
+tags: ["orm", "domain-driven-design", "domain-model", "persistence", "clean-architecture"]
 summary: "An ORM entity maps data to storage. A domain entity represents business concepts, identity, and rules. Sharing a class can be convenient, but the two responsibilities often diverge as a system grows."
 coverAlt: "A persistence model and a domain model separated by a mapping boundary, with the domain model independent of storage details."
 aliases: ["/blog/orm-entity-vs-domain-entity/"]

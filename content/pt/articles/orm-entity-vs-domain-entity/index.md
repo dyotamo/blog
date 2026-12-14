@@ -2,7 +2,8 @@
 title: "Entidade de ORM ≠ Entidade de Domínio"
 description: "Podem começar com os mesmos atributos, mas os modelos de persistência e de domínio têm responsabilidades diferentes. Descubra onde divergem e quando compensa mantê-los separados."
 date: "2026-11-11"
-tags: ["orm", "domain-driven-design", "software-architecture", "persistence", "domain-model", "clean-architecture"]
+categories: ["Architecture & System Design"]
+tags: ["orm", "domain-driven-design", "domain-model", "persistence", "clean-architecture"]
 summary: "Uma entidade de ORM mapeia dados para armazenamento. Uma entidade de domínio representa conceitos, identidade e regras de negócio. Partilhar uma classe pode ser conveniente, mas as responsabilidades tendem a divergir à medida que o sistema cresce."
 coverAlt: "Um modelo de persistência e um modelo de domínio separados por uma fronteira de mapeamento, com o domínio independente dos detalhes de armazenamento."
 aliases: ["/blog/orm-entity-vs-domain-entity/"]

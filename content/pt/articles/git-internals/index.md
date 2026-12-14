@@ -2,7 +2,8 @@
 title: "Por dentro do Git: porque foi concebido assim"
 description: "Conheça as origens e decisões de design do Git, do modelo de objectos e das branches aos diffs, packfiles e arquivos."
 date: "2026-12-06"
-tags: ["git", "version-control", "diff", "compression", "archives"]
+categories: ["Software Engineering"]
+tags: ["git", "version-control", "content-addressing", "packfiles", "branching"]
 summary: "Os mecanismos internos do Git fazem mais sentido quando vistos à luz dos problemas que procurou resolver. Conheça o contexto histórico por detrás do modelo de objectos, referências, área de staging, diffs, packfiles e ferramentas de arquivo."
 coverAlt: "O histórico do Git forma um grafo de commits que referenciam trees e blobs reutilizáveis, armazenados eficientemente em packfiles."
 ---

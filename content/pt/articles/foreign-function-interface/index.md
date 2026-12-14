@@ -2,7 +2,8 @@
 title: "Interfaces de Funções Estrangeiras: o que acontece na fronteira?"
 description: "Acompanhe uma chamada de Python a uma biblioteca C e compreenda como uma FFI trata símbolos, tipos, convenções de chamada, memória e erros."
 date: "2026-12-07"
-tags: ["ffi", "c", "python", "rust", "abi", "programação-de-sistemas"]
+categories: ["Programming Languages"]
+tags: ["ffi", "abi", "c", "python", "rust", "memory-safety", "systems-programming"]
 summary: "Uma FFI permite que código escrito numa linguagem invoque código escrito noutra, mas não elimina as fronteiras entre os seus runtimes. Acompanhe uma chamada ctypes até ao código nativo e veja porque são importantes a compatibilidade da ABI, a propriedade da memória e o tratamento explícito de erros."
 coverAlt: "Um runtime Python atravessa uma fronteira FFI para invocar uma função C numa biblioteca partilhada carregada."
 ---

@@ -2,7 +2,8 @@
 title: "Nebula Protocol: enquadrar pedidos de cache sobre TCP"
 description: "Como criei um protocolo TCP binário e versionado para o NebulaCache, a minha cache de chave-valor em memória e de nó único, e as responsabilidades de framing, compatibilidade e segurança que isso implica."
 date: "2026-11-23"
-tags: ["nebula-cache", "protocols", "networking", "rust", "tcp", "distributed-systems"]
+categories: ["Backend Engineering"]
+tags: ["nebula-cache", "network-protocols", "tcp", "rust", "binary-protocol", "message-framing", "protocol-versioning"]
 summary: "O NebulaCache é o meu projecto de cache de chave-valor em memória e de nó único, com TTL, memória limitada e SDKs em cinco linguagens. Criei o Nebula Protocol para ligar esses clientes ao servidor através de TCP."
 coverAlt: "Um frame de pedido do Nebula Protocol percorre TCP desde um SDK cliente até ao servidor NebulaCache."
 aliases: ["/blog/nebula-protocol/"]

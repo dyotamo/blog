@@ -2,7 +2,8 @@
 title: "O que existe realmente dentro de uma imagem OCI?"
 description: "Uma explicação de manifests OCI, layers, digests e de como o OverlayFS Linux combina camadas e executa o copy-up."
 date: "2026-11-25"
-tags: ["containers", "oci", "docker", "images", "devops"]
+categories: ["DevOps & Infrastructure"]
+tags: ["containers", "oci", "docker", "overlayfs", "image-layers", "linux"]
 summary: "Compreenda manifests e layers OCI e veja como o OverlayFS apresenta um filesystem combinado e copia ficheiros da camada inferior para a superior quando são alterados."
 coverAlt: "Manifest, configuração e layers de filesystem representados como componentes de uma imagem OCI."
 ---

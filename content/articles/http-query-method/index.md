@@ -2,7 +2,8 @@
 title: "HTTP QUERY: Safe Requests with Content"
 description: "Learn how RFC 10008 defines the HTTP QUERY method and how its semantics differ from GET and POST."
 date: "2026-07-12"
-tags: ["http", "rfc-10008", "ietf", "web", "protocols", "api", "rest", "networking"]
+categories: ["Backend Engineering"]
+tags: ["http", "http-query", "rfc-10008", "web-apis", "caching", "cors"]
 summary: "This article follows the method's history and request semantics, then explains its cache key, security considerations, and implementation requirements."
 coverAlt: "Illustration of the HTTP QUERY method and its request body."
 aliases: ["/blog/http-query-method/"]
