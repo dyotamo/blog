@@ -33,7 +33,7 @@ Considera um pedido que demora 100 ms no total:
 | Outras operações | 10 ms |
 | **Total** | **100 ms** |
 
-Suponhamos que uma nova implementação torna a lógica de negócio dez vezes mais rápida: passa de 5 ms para 0,5 ms. A [Lei de Amdahl](https://en.wikipedia.org/wiki/Amdahl%27s_law) explica por que o ganho global é limitado: uma optimização só reduz o tempo da parte que afecta, enquanto o resto continua a demorar o mesmo. Como a lógica de negócio representa apenas 5 ms dos 100 ms iniciais, acelerá-la dez vezes reduz a latência total para 95,5 ms, ou seja, 4,5%. Esta explicação pressupõe que o restante trabalho se mantém fixo. A [Lei de Gustafson](https://en.wikipedia.org/wiki/Gustafson%27s_law) considera outro cenário, em que o problema cresce à medida que há mais recursos disponíveis.
+Suponhamos que uma nova implementação torna a lógica de negócio dez vezes mais rápida: passa de 5 ms para 0,5 ms. A [Lei de Amdahl](https://doi.org/10.1145/1465482.1465560) explica por que o ganho global é limitado: uma optimização só reduz o tempo da parte que afecta, enquanto o resto continua a demorar o mesmo. Como a lógica de negócio representa apenas 5 ms dos 100 ms iniciais, acelerá-la dez vezes reduz a latência total para 95,5 ms, ou seja, 4,5%. Esta explicação pressupõe que o restante trabalho se mantém fixo. A [Lei de Gustafson](https://dl.acm.org/doi/10.1145/42411.42415) considera outro cenário, em que o problema cresce à medida que há mais recursos disponíveis.
 
 ## O bottleneck pode estar noutra camada
 
@@ -111,5 +111,5 @@ Antes de migrar, mede. Antes de optimizar, identifica. Os utilizadores não sent
 - [Observabilidade de Sistemas: Métricas, Logs e Traces](/pt/blog/observability-systems/) — artigo complementar sobre sinais de telemetria e OpenTelemetry.
 - [Observability primer](https://opentelemetry.io/docs/concepts/observability-primer/) — conceitos de observabilidade na documentação do OpenTelemetry.
 - [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/) — arquitectura e função do Collector no pipeline de telemetria.
-- [Lei de Amdahl](https://en.wikipedia.org/wiki/Amdahl%27s_law) — explica como a parte não optimizada limita o ganho global.
-- [Lei de Gustafson](https://en.wikipedia.org/wiki/Gustafson%27s_law) — aborda o desempenho quando o tamanho do problema cresce com os recursos disponíveis.
+- [Validity of the Single Processor Approach to Achieving Large Scale Computing Capabilities](https://doi.org/10.1145/1465482.1465560) — artigo original de Gene Amdahl sobre os limites de acelerar apenas parte do trabalho.
+- [Reevaluating Amdahl's Law](https://dl.acm.org/doi/10.1145/42411.42415) — análise de John Gustafson sobre cargas de trabalho que crescem com os recursos disponíveis.
