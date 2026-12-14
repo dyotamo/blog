@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+	<title id="title">Talvez a tua aplicação não precise de Rust</title>
+	<desc id="description">Uma comparação visual entre o tempo de execução da aplicação e a espera por uma query PostgreSQL.</desc>
+	<defs>
+		<linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0%" stop-color="#07111f" />
+			<stop offset="100%" stop-color="#15243a" />
+		</linearGradient>
+		<radialGradient id="glow">
+			<stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.28" />
+			<stop offset="100%" stop-color="#1d4ed8" stop-opacity="0" />
+		</radialGradient>
+		<linearGradient id="database" x1="0" y1="0" x2="1" y2="0">
+			<stop offset="0%" stop-color="#22d3ee" />
+			<stop offset="100%" stop-color="#0891b2" />
+		</linearGradient>
+		<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+			<path d="M32 0H0V32" fill="none" stroke="#29415b" stroke-width="0.7" />
+		</pattern>
+	</defs>
+	<rect width="1200" height="630" fill="url(#background)" />
+	<rect width="1200" height="630" fill="url(#grid)" opacity="0.4" />
+	<circle cx="930" cy="280" r="390" fill="url(#glow)" />
+	<path d="M0 545C220 470 390 625 635 550S1010 460 1200 520V630H0Z" fill="#091523" opacity="0.78" />
+
+	<g font-family="Inter, system-ui, -apple-system, sans-serif">
+		<text x="72" y="88" fill="#67e8f9" font-size="16" font-weight="700" letter-spacing="3">ANTES DE REESCREVER, MEÇA</text>
+		<text x="70" y="184" fill="#f8fafc" font-size="52" font-weight="800" letter-spacing="-1.5">É mesmo a linguagem</text>
+		<text x="70" y="248" fill="#f8fafc" font-size="58" font-weight="800" letter-spacing="-2">o gargalo?</text>
+		<text x="74" y="304" fill="#cbd5e1" font-size="20" font-weight="500">Segue o pedido. Descobre onde se perde tempo.</text>
+		<g transform="translate(74 364)">
+			<rect width="292" height="52" rx="26" fill="#172b40" stroke="#35516b" />
+			<circle cx="28" cy="26" r="7" fill="#34d399" />
+			<text x="48" y="32" fill="#e2e8f0" font-size="14" font-weight="700" letter-spacing="1">MEDIR ANTES DE MIGRAR</text>
+		</g>
+	</g>
+
+	<g transform="translate(675 112)" font-family="Inter, system-ui, -apple-system, sans-serif">
+		<rect width="462" height="404" rx="18" fill="#081523" stroke="#35516b" stroke-width="2" />
+		<text x="30" y="44" fill="#94a3b8" font-size="12" font-weight="700" letter-spacing="2">EXEMPLO DE PEDIDO · 800 ms</text>
+		<text x="30" y="104" fill="#e2e8f0" font-size="16" font-weight="700">Execução na API</text>
+		<text x="430" y="104" fill="#94a3b8" font-size="14" text-anchor="end">90 ms</text>
+		<rect x="30" y="119" width="106" height="12" rx="6" fill="#a78bfa" />
+		<text x="30" y="184" fill="#e2e8f0" font-size="16" font-weight="700">PostgreSQL</text>
+		<text x="430" y="184" fill="#67e8f9" font-size="14" font-weight="700" text-anchor="end">620 ms</text>
+		<rect x="30" y="199" width="372" height="16" rx="8" fill="#0e3a5f" />
+		<rect x="30" y="199" width="372" height="16" rx="8" fill="url(#database)" />
+		<text x="30" y="268" fill="#e2e8f0" font-size="16" font-weight="700">API externa</text>
+		<text x="430" y="268" fill="#94a3b8" font-size="14" text-anchor="end">90 ms</text>
+		<rect x="30" y="283" width="106" height="12" rx="6" fill="#fb7185" />
+		<line x1="30" y1="330" x2="432" y2="330" stroke="#29415b" />
+		<circle cx="38" cy="363" r="6" fill="#22d3ee" />
+		<text x="54" y="369" fill="#cbd5e1" font-size="13">A maior espera pode estar fora do teu código.</text>
+		<text x="30" y="394" fill="#64748b" font-size="10">VALORES ILUSTRATIVOS</text>
+	</g>
+</svg>
