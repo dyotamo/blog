@@ -16,3 +16,6 @@ path = "github.com/jpanther/congo/v2"
 
 [params]
 mainSections = ["articles"]
+
+[params.umami]
+websiteId = "b296988d-39ef-4bbf-9369-87ef0a1b4761"

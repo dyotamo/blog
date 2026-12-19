@@ -1,3 +1,9 @@
+{{ with .Site.Params.umami.websiteId }}
+  <script defer src="https://cloud.umami.is/script.js" data-website-id="{{ . }}" data-do-not-track="true" data-exclude-search="true" data-exclude-hash="true"></script>
+  {{ $algorithm := $.Site.Params.fingerprintAlgorithm | default "sha256" }}
+  {{ $analytics := resources.Get "js/analytics.js" | minify | resources.Fingerprint $algorithm }}
+  <script defer src="{{ $analytics.Permalink }}" integrity="{{ $analytics.Data.Integrity }}"></script>
+{{ end }}
 {{ if strings.Contains (lower .RawContent) "```mermaid" }}
   {{ $algorithm := .Site.Params.fingerprintAlgorithm | default "sha256" }}
   {{ $mermaidLib := resources.Get "lib/mermaid/mermaid.min.js" }}
